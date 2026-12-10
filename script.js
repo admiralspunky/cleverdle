@@ -10,7 +10,7 @@
 
 // I'm loading some variables, including both of my wordlists, from other files.
 
-const debugMode=false;
+const debugMode=true;
 function debug(s) {
     if (debugMode) console.log(s)
 }
