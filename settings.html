@@ -149,7 +149,7 @@
 			localStorage.setItem('volume',e.currentTarget.value / 10)
 			console.log("volume " + e.currentTarget.value)
 			
-			let beat = new Audio('http://sevendral.com/cleverdle/res/success-1-6297.mp3');
+			let beat = new Audio('https://admiralspunky.github.io/cleverdle/res/success-1-6297.mp3');
 			beat.volume = e.currentTarget.value / 10
 			beat.play();
 			})
@@ -184,16 +184,7 @@
 		</script>
 		-->
 		
-	<br>
-	<b>mode:</b>
-	  <input type="radio" id="age1" name="mode" value="daily" onClick="localStorage.setItem('mode','daily');">
-	  <label for="age1">daily</label>
-	  <input type="radio" id="age2" name="mode" value="free" onClick="localStorage.setItem('mode','free');">
-	  <label for="age2">free</label>  
-	  <input type="radio" id="age3" name="mode" value="marathon" onClick="localStorage.setItem('mode','marathon');">
-	  <label for="age3" title="solve one puzzle, then keep doubling until you either lose or beat 64">marathon</label>
 
-	<br><br>
 		
 	<div class=checkbox>	<label><input type="checkbox" id="altColor">alternate colors</label>	</div>
 	<script>
@@ -222,6 +213,17 @@
 	<br> Current - this is where the next letter you type will go, like a cursor
 
 
+
+	<br><br><br>
+	<b>start a new game for these settings to take effect</b>
+	</br></br>
+	mode:
+	  <input type="radio" id="age1" name="mode" value="daily" onClick="localStorage.setItem('mode','daily');">
+	  <label for="age1">daily</label>
+	  <input type="radio" id="age2" name="mode" value="free" onClick="localStorage.setItem('mode','free');">
+	  <label for="age2">free</label>  
+	  <input type="radio" id="age3" name="mode" value="marathon" onClick="localStorage.setItem('mode','marathon');">
+	  <label for="age3" title="solve one puzzle, then keep doubling until you either lose or beat 64">marathon</label>
 
 	<br><br>
 		
